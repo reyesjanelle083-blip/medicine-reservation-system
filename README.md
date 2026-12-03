@@ -10,3 +10,6 @@ unnecessary travel, long waiting times, and inconvenience.
 
 ## Team Members
 - Janelle Renee I. Reyes
+
+## Target Users
+Pharmacy customers, patients, caregivers, and pharmacy staff.
