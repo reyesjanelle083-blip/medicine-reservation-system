@@ -3,6 +3,7 @@ const medicines = [
     { name: "Cetirizine", stock: 30, reserved: 5 },
     { name: "Amoxicillin", stock: 20, reserved: 15 },
     { name: "Ibuprofen", stock: 40, reserved: 20 },
+    { name: "Loperamide", stock: 15, reserved: 15 },
 ];
 
 // Question 1: What medicines are listed in the system?
