@@ -1,0 +1,172 @@
+/* Color Palette */
+:root {
+    --primary: #3368A0;
+    --secondary: #66A3BF;
+    --mint: #C8DFDB;
+    --cream: #F2EFE7;
+    --accent: #B42338;
+    --dark: #24476B;
+}
+
+/* General Styling */
+body {
+    background-color: var(--cream);
+    font-family: Arial, sans-serif;
+    color: #334155;
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--dark);
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: var(--primary);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    white-space: normal;
+    max-width: 75%;
+}
+
+.navbar-brand i {
+    margin-right: 5px;
+}
+
+.nav-link {
+    color: white;
+    margin-left: 10px;
+}
+
+.nav-link:hover {
+    color: var(--mint);
+}
+
+/* Hero Section */
+.hero {
+    background-color: var(--mint);
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+}
+
+.hero-label {
+    color: var(--primary);
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero-icon {
+    background-color: var(--cream);
+    color: var(--primary);
+    border-radius: 50%;
+    width: 210px;
+    height: 210px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-size: 100px;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: white;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+    background-color: #8F1C2D;
+    border-color: #8F1C2D;
+    color: white;
+}
+
+/* Medicine Cards */
+.medicine-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.medicine-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(51, 104, 160, 0.15);
+}
+
+.medicine-icon {
+    background-color: var(--secondary);
+    color: white;
+    font-size: 55px;
+    padding: 30px;
+    text-align: center;
+}
+
+.medicine-card .card-title {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.stock-label {
+    color: #246354;
+    font-weight: bold;
+}
+
+.low-stock {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* How It Works */
+.how-it-works {
+    background-color: var(--mint);
+}
+
+.step-icon {
+    color: var(--primary);
+    font-size: 45px;
+}
+
+/* About Section */
+.about-section {
+    background-color: var(--cream);
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary);
+    color: white;
+}
+
+footer h5 {
+    color: white;
+}
+
+footer a {
+    color: white;
+}
+
+/* Mobile View */
+@media (max-width: 767px) {
+    .hero {
+        text-align: center;
+        padding-top: 40px !important;
+        padding-bottom: 40px !important;
+    }
+
+    .hero-icon {
+        width: 150px;
+        height: 150px;
+        font-size: 70px;
+    }
+
+    .navbar-brand {
+        font-size: 16px;
+    }
+}
